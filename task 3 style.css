@@ -1,0 +1,26 @@
+bbody {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Default (Desktop) */
+.container {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    background-color: lightblue;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    background-color: lightgreen;
+  }
+}
